@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T04:32:04",
+ "generated_at": "2026-12-03T04:41:10",
  "mode": "recommendation",
  "snapshot_missing": false,
  "gate": {
   "state": "IN",
-  "pool_index": 10.729,
-  "ma30": 10.266,
-  "as_of": "2026-11-30",
+  "pool_index": 11.065,
+  "ma30": 10.528,
+  "as_of": "2026-12-02",
   "snapshot_missing": false
  },
  "summary": {
@@ -15,10 +15,10 @@
   "latest_trade_date": "2026-11-19",
   "data_freshness": {
    "fund_flow_asof": "2026-11-25",
-   "fund_flow_age_days": 5,
+   "fund_flow_age_days": 7,
    "fund_flow_inherited": true,
-   "snapshot_generated_at": "2026-12-01T04:41:10",
-   "snapshot_end": "2026-11-30"
+   "snapshot_generated_at": "2026-12-03T04:40:39",
+   "snapshot_end": "2026-12-02"
   }
  },
  "industry_dist": {
@@ -78,11 +78,11 @@
   "regime": "risk_on",
   "confidence": 0.357,
   "signals": {
-   "fear_greed": 32.9428571428571,
+   "fear_greed": 32.8285714285714,
    "fear_greed_rating": "fear",
-   "copper_gold_trend_20d": -5.111528185672509,
-   "vix": 18.350000381469727,
-   "dxy_trend_20d": 2.9076253126332885,
+   "copper_gold_trend_20d": -5.157786405255516,
+   "vix": 18.34000015258789,
+   "dxy_trend_20d": 2.906644208621656,
    "cftc_copper_mm_net": 23581.0,
    "cftc_copper_mm_change": -5111.0,
    "cftc_copper_as_of": "2026-11-24"
@@ -92,7 +92,7 @@
  },
  "global_news": {
   "source": "sina_7x24_global",
-  "fetched_at": "2026-12-03 04:32",
+  "fetched_at": "2026-12-03 04:41",
   "items": [
    {
     "time": "04:31",
